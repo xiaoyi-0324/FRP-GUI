@@ -101,6 +101,11 @@ The saved profile includes the token in plain text. Keep your computer account s
 
 This project is a graphical launcher for [fatedier/frp](https://github.com/fatedier/frp). frp is distributed under the Apache License 2.0.
 
+## Related Projects
+
+https://moonproxy.app — A cross-platform FRP desktop client built with Tauri v2 + Vue 3 + Rust for non-technical users, featuring traffic monitoring and automatic updates for the frpc engine.
+
+
 ## 中文说明
 
 FRP GUI Client 是一个适用于 Windows 与 macOS 的 frp 图形化客户端。它把常用的 `frpc` 配置放进一个清晰的桌面界面中：填写中继服务器地址、端口和 Token，添加映射，然后一键启动、停止或查看日志。你不需要手动编写 `frpc.toml`，但仍然可以在界面中预览程序生成的配置。
@@ -197,3 +202,7 @@ frp 由两部分组成：部署在公网服务器上的 `frps` 中继服务端�
 - 不要在缺少强密码、多因素认证、访问控制或防火墙规则的情况下，直接公开数据库、远程桌面和后台管理页面。
 - 建议为每个服务设置独立认证，并定期检查不再使用的映射后将其停止或删除。
 - 默认保持 TLS 开启，并使用随机且不重复的 Token。
+
+### 相关项目
+
+https://moonproxy.app — 基于 Tauri v2 + Vue 3 + Rust 构建的跨平台 FRP 桌面客户端（Windows / macOS），面向非技术用户，支持流量监控和 frpc 引擎自动更新。
